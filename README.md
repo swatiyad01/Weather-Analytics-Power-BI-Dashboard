@@ -41,6 +41,3 @@ An interactive **Weather Analytics Dashboard** built in **Power BI** using live 
 - Interactive visuals and KPIs
 - Portfolio-ready Power BI project
 
----
-
-If you found this project helpful, consider giving it a ⭐!
