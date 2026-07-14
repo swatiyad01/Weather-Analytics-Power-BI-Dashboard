@@ -23,7 +23,8 @@ An interactive **Weather Analytics Dashboard** built in **Power BI** using live 
 
 ## 📷 Dashboard Preview
 
-> *(Add your dashboard screenshot here)*
+> ![Uploading image.png…]()
+
 
 ## 📚 Skills Demonstrated
 
